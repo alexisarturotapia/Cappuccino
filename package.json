@@ -1,0 +1,32 @@
+{
+  "name": "bankaccount-node",
+  "version": "1.0.0",
+  "description": "Proyecto demostrativo en Node.js: Arquitectura Limpia, SOLID, pruebas unitarias y de integracion con Jest + Supertest.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --coverage",
+    "test:unit": "jest tests/unit --verbose",
+    "test:integration": "jest tests/integration --verbose --runInBand",
+    "test:watch": "jest --watch"
+  },
+  "keywords": ["nodejs", "clean-architecture", "solid", "jest", "testing"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": [
+      "src/**/*.js"
+    ],
+    "coveragePathIgnorePatterns": [
+      "src/server.js"
+    ]
+  }
+}
